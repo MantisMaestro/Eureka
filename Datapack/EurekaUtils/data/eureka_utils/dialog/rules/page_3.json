@@ -1,0 +1,64 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "Eureka's Rules (3/4)",
+    "bold": true,
+    "color": "gold"
+  },
+  "external_title": "Eureka's Rules",
+  "body": {
+    "type": "minecraft:plain_message",
+    "width": 400,
+    "contents": [
+      "",
+      {
+        "text": "7. The End Dimension",
+        "bold": true,
+        "color": "yellow"
+      },
+      "\nAt the start of a new map, The End is disabled for approximately a month. This is to give everyone time to prep for the Dragon Fight, which is an announced event! The outer End islands are sometimes reset to make elytra hunting easier.",
+      "\n\n",
+      {
+        "text": "8. Farms, Redstone, & Entities",
+        "bold": true,
+        "color": "yellow"
+      },
+      "\nAll 3 of these things create the most stress for our server. To provide the best experience for everyone, we have some guidelines/rules that must be followed.",
+      "\n\n",
+      {
+        "text": "Entities & Collision: ",
+        "color": "aqua"
+      },
+      "Don't use any form of entity cramming. Farms that have entities sharing a single block is prohibited. Additionally, please give entities ample room. Tightly packed mobs create significant lag.",
+      "\n",
+      {
+        "text": "Item Frames: ",
+        "color": "aqua"
+      },
+      "Please use sparingly."
+    ]
+  },
+  "columns": 2,
+  "actions": [
+    {
+      "label": "< Back",
+      "width": 100,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "eureka_utils:rules/page_2"
+      }
+    },
+    {
+      "label": "Next >",
+      "width": 100,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "eureka_utils:rules/page_4"
+      }
+    }
+  ],
+  "exit_action": {
+    "label": "Done",
+    "width": 200
+  }
+}

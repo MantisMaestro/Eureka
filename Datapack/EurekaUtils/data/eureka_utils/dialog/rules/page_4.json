@@ -1,0 +1,71 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "Eureka's Rules (4/4)",
+    "bold": true,
+    "color": "gold"
+  },
+  "external_title": "Eureka's Rules",
+  "body": {
+    "type": "minecraft:plain_message",
+    "width": 400,
+    "contents": [
+      "",
+      {
+        "text": "Falling Items: ",
+        "color": "aqua"
+      },
+      "Do not build farms that repeatedly bounce items via slimeblocks, water, pistons, etc.",
+      "\n",
+      {
+        "text": "Exposed Hoppers: ",
+        "color": "aqua"
+      },
+      "Cover hoppers not collecting items above them with composters or solid blocks. This significantly reduces lag produced by hoppers.",
+      "\n",
+      {
+        "text": "Infinitely looping Redstone Clocks: ",
+        "color": "aqua"
+      },
+      "Any Redstone clock needs to have an on/off switch, and must be off if not actively being used. Avoid using these clocks if at all possible. Please ask for help to find a workaround for a redstone clock if you need it.",
+      "\n",
+      {
+        "text": "Additional Clarification: ",
+        "color": "aqua"
+      },
+      "Farms must be toggleable on/off, and auto-kill capable if a player is not actively killing them to stop mobs from building up.",
+      "\n\n",
+      "For any questions, please reach out to staff directly or via the Staff-Hotline Discord channel.\n",
+      {
+        "text": "Welcome to Eureka!",
+        "bold": true,
+        "color": "gold"
+      },
+      " We hope you stick around"
+    ]
+  },
+  "columns": 2,
+  "actions": [
+    {
+      "label": "< Back",
+      "width": 100,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "eureka_utils:rules/page_3"
+      }
+    },
+    {
+      "label": "Our Website",
+      "tooltip": "https://eurekamc.com",
+      "width": 100,
+      "action": {
+        "type": "open_url",
+        "url": "https://eurekamc.com"
+      }
+    }
+  ],
+  "exit_action": {
+    "label": "Done",
+    "width": 200
+  }
+}

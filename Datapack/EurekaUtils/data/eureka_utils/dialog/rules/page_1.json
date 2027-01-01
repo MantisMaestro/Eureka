@@ -1,0 +1,51 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "Eureka's Rules (1/4)",
+    "bold": true,
+    "color": "gold"
+  },
+  "external_title": "Eureka's Rules",
+  "body": {
+    "type": "minecraft:plain_message",
+    "width": 400,
+    "contents": [
+      "",
+      {
+        "text": "1. Join the Eureka Minecraft Discord",
+        "bold": true,
+        "color": "yellow"
+      },
+      "\nDiscord is the primary tool we use to communicate with players. To stay up to date with rules, events, staff, and to join the main world, you will need to join the Discord.",
+      "\n\n",
+      {
+        "text": "2. This is not an Anarchy Server",
+        "bold": true,
+        "color": "yellow"
+      },
+      "\nNo griefing, stealing, hacking, X-raying, cheating, or duping (of any kind). This includes mods such as FreeCam which allow you to see sealed off locations.",
+      "\n\n",
+      {
+        "text": "3. PVP",
+        "bold": true,
+        "color": "yellow"
+      },
+      "\nPVP is enabled on Eureka, but unconsented PVP is not allowed. For any problems please reach out to staff via direct message or through the Staff-Hotline Discord channel."
+    ]
+  },
+  "columns": 2,
+  "actions": [
+    {
+      "label": "Next >",
+      "width": 100,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "eureka_utils:rules/page_2"
+      }
+    }
+  ],
+  "exit_action": {
+    "label": "Done",
+    "width": 200
+  }
+}

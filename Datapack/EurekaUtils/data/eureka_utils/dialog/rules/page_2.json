@@ -1,0 +1,59 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "Eureka's Rules (2/4)",
+    "bold": true,
+    "color": "gold"
+  },
+  "external_title": "Eureka's Rules",
+  "body": {
+    "type": "minecraft:plain_message",
+    "width": 400,
+    "contents": [
+      "",
+      {
+        "text": "4. Spawn Area Building",
+        "bold": true,
+        "color": "yellow"
+      },
+      "\nSpawn is collaborative between staff, and players who wish to help build. If you're not helping build spawn, please don't mine or terraform within 500 blocks of spawn.",
+      "\n\n",
+      {
+        "text": "5. Players Bases",
+        "bold": true,
+        "color": "yellow"
+      },
+      "\nPlease give space. While there isn't an official way to claim an area, if someone was building somewhere before you, please respect it and give them some room. (Or ask them if you can join their plot, make friends :D )",
+      "\n\n",
+      {
+        "text": "6. AFK Gameplay",
+        "bold": true,
+        "color": "yellow"
+      },
+      "\nAFK fishing is not allowed. Other forms of auto farming are OK, but farms must have a visible and apparent auto-kill function if applicable. Eureka has an AFK kick timer. Circumventing this timer with unmanned methods is not allowed."
+    ]
+  },
+  "columns": 2,
+  "actions": [
+    {
+      "label": "< Back",
+      "width": 100,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "eureka_utils:rules/page_1"
+      }
+    },
+    {
+      "label": "Next >",
+      "width": 100,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "eureka_utils:rules/page_3"
+      }
+    }
+  ],
+  "exit_action": {
+    "label": "Done",
+    "width": 200
+  }
+}
